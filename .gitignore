@@ -1,0 +1,23 @@
+# Dataset — never commit (multi-GB, and it's redistributed under its own license)
+dataset/
+*.zip
+7days*/
+111_days/
+
+# Model checkpoints
+saved_models/
+*.pth
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+env/
+
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
